@@ -1,0 +1,17 @@
+# Data: EXIST files and the NRC lexicon are not redistributable
+data/
+*.csv
+
+# Generated results
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# R leftovers from the original project
+.RData
+.Rhistory
+.Rproj.user/
+*.rds
